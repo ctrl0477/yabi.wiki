@@ -15,8 +15,6 @@ It automatically modifies your window layout using a binary space partitioning (
 
 A flexible command-line interface (`yabi -m`) allows you to control and query windows, spaces, and displays to enable integration with tools like [&nearr;&nbsp;skhd][gh-skhd] for custom keyboard shortcuts and [&nearr;&nbsp;Sketchybar][gh-sketchybar] or [&nearr;&nbsp;Übersicht][gh-uebersicht] for custom status bars.
 
-To keep the codebase lean and maintainable, yabi intentionally omits legacy Intel (x86-64) and pre-Sequoia macOS support, the SIP-disabling scripting addition, and non-core cosmetic extras from upstream yabai (such as window frame animations, window opacity, window shadows, Picture-in-Picture, scratchpads, and insert feedback overlays).
-
 ### Installation requirements
 
 Please read the below requirements and recommendations carefully. Make sure you fulfil all requirements before filing an issue.
@@ -40,7 +38,7 @@ Please also take note of the following caveats.
 
 ### Quickstart guide
 
-yabi works completely with System Integrity Protection enabled — there is no scripting addition to configure and no need to disable SIP. You can install yabi using the release installer script, Homebrew (`ctrl0477/tap/yabi`), or by building from source.
+yabi works with System Integrity Protection enabled and can be installed using the release installer script, Homebrew (`ctrl0477/tap/yabi`), or by building from source.
 
 1. Install yabi and grant Accessibility permissions in System Settings
 2. Configure yabi to your liking (`~/.config/yabi/yabirc` or `~/.yabirc`)
@@ -65,12 +63,10 @@ Useful HTML entities for this table:
 |**Windows & Spaces**|
 |BSP, stack, and float layouts|&#10003;|&#10003;|&#10007;|
 |Animation-free space switching|&#10003;|&#10003;|&#10007;|
-|Create, destroy, and move spaces|&#10007;|&#10003;**|&#10007;|
 |**Displays**|
 |Support multiple displays|&#10003;|&#10003;|&#10003;*|
 
-\* partially  
-\*\* requires disabling SIP and loading the scripting addition
+\* partially
 
 [gh-yabai]: https://github.com/asmvik/yabai
 [gh-skhd]: https://github.com/asmvik/skhd

@@ -17,8 +17,6 @@ chmod +x ~/.config/yabi/yabirc
 
 All configuration options can be changed at runtime as well.
 
-> **Migrating from upstream yabai:** Rename your `yabairc` to `yabirc`, replace `yabai` with `yabi`, and remove any lines setting options omitted from yabi (such as `window_animation_*`, `window_opacity*`, `active_window_opacity`, `normal_window_opacity`, `window_shadow`, `insert_feedback_color`, and `sudo yabai --load-sa`).
-
 ### Debug output and error reporting
 
 If something is not working as you expect, check the output and error logs. To enable debug output, ensure your configuration file contains `yabi -m config debug_output on` or launch yabi with the `--verbose` flag. When running yabi as a service, view the logs as follows:

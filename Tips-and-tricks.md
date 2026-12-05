@@ -90,12 +90,12 @@ function check_for_updates() {
 	if command -v jq > /dev/null 2>&1; then
 		installed="$(brew info --json /yabai \
 			| jq -r '.[0].installed[0].version')"
-		remote="$(curl -fsSL "https://api.github.com/repos/asmvik/yabai/commits" \
+		remote="$(curl -fsSL "https://api.github.com/repos/ctrl0477/yabi/commits" \
 			| jq -r '"HEAD-" + (.[0].sha | explode | .[0:7] | implode)')"
 	else
 		installed="$(brew info /yabai | grep 'HEAD-' \
 			| awk '{print substr($1,length($1)-6)}')"
-		remote="$(git ls-remote 'https://github.com/asmvik/yabai.git' HEAD \
+		remote="$(git ls-remote 'https://github.com/ctrl0477/yabi.git' HEAD \
 			| awk '{print substr($1,1,7)}')"
 	fi
 

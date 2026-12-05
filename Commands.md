@@ -353,10 +353,10 @@ For example, to get the window identifiers of all windows on space 2, you could 
 yabai -m query --windows --space 2 | jq '.[].id'
 ```
 
-[docs-display]: https://github.com/asmvik/yabai/blob/master/doc/yabai.asciidoc#display
-[wiki-config]: https://github.com/asmvik/yabai/wiki/Configuration
-[example-skhdrc]: https://github.com/asmvik/yabai/blob/master/examples/skhdrc
-[docs-rule]: https://github.com/asmvik/yabai/blob/master/doc/yabai.asciidoc#rule
-[docs-signal]: https://github.com/asmvik/yabai/blob/master/doc/yabai.asciidoc#signal
+[docs-display]: https://github.com/ctrl0477/yabi/blob/main/doc/yabai.asciidoc#display
+[wiki-config]: https://github.com/ctrl0477/yabi/wiki/Configuration
+[example-skhdrc]: https://github.com/ctrl0477/yabi/blob/main/examples/skhdrc
+[docs-rule]: https://github.com/ctrl0477/yabi/blob/main/doc/yabai.asciidoc#rule
+[docs-signal]: https://github.com/ctrl0477/yabi/blob/main/doc/yabai.asciidoc#signal
 [gh-skhd]: https://github.com/asmvik/skhd
 [gh-jq]: https://github.com/stedolan/jq

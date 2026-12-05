@@ -34,7 +34,7 @@ Click the + button at the bottom left of the list view and enter your password t
 Starting with `yabai --start-service` will prompt the user to allow `yabai` accessibility permissions.
 Check the box next to `yabai` to allow accessibility permissions.
 
-If you disabled System Integrity Protection; [configure the scripting addition](https://github.com/asmvik/yabai/wiki/Installing-yabai-(from-HEAD)#configure-scripting-addition). Afterwards simply start yabai. 
+If you disabled System Integrity Protection; [configure the scripting addition](https://github.com/ctrl0477/yabi/wiki/Installing-yabai-(from-HEAD)#configure-scripting-addition). Afterwards simply start yabai. 
 
 ```sh
 # start yabai
@@ -43,7 +43,7 @@ yabai --start-service
 
 ### Updating to latest HEAD
 
-To upgrade yabai to the latest version from HEAD, simply reinstall it with Homebrew, codesign it, and [reconfigure the scripting addition](https://github.com/asmvik/yabai/wiki/Installing-yabai-(from-HEAD)#configure-scripting-addition) again:
+To upgrade yabai to the latest version from HEAD, simply reinstall it with Homebrew, codesign it, and [reconfigure the scripting addition](https://github.com/ctrl0477/yabi/wiki/Installing-yabai-(from-HEAD)#configure-scripting-addition) again:
 
 ```sh
 # set codesigning certificate name here (default: yabai-cert)
@@ -88,7 +88,7 @@ echo "$(whoami) ALL=(root) NOPASSWD: sha256:$(shasum -a 256 $(which yabai) | cut
 ```
 
 After the above edit has been made, add the command to load the scripting addition at the top of your yabairc config file.  
-This file may not yet exist, and you can read about how to create it and configure yabai [here](https://github.com/asmvik/yabai/wiki/Configuration#configuration-file)
+This file may not yet exist, and you can read about how to create it and configure yabai [here](https://github.com/ctrl0477/yabi/wiki/Configuration#configuration-file)
 
 ```
 # for this to work you must configure sudo such that

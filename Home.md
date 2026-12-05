@@ -1,10 +1,10 @@
 <h1 align="center">yabai</h1>
 <p align="center">Tiling window management native to the Mac.</p>
 <p align="center">
-    <a href="https://github.com/asmvik/yabai/blob/master/LICENSE.txt"><img src="https://img.shields.io/github/license/asmvik/yabai.svg?color=green" alt="license"></a>
-    <a href="https://github.com/asmvik/yabai/blob/master/doc/yabai.asciidoc"><img src="https://img.shields.io/badge/view-documentation-green.svg" alt="documentation"></a>
-    <a href="https://github.com/asmvik/yabai/blob/master/CHANGELOG.md"><img src="https://img.shields.io/badge/view-changelog-green.svg" alt="changelog"></a>
-    <a href="https://github.com/asmvik/yabai/releases"><img src="https://img.shields.io/github/commits-since/asmvik/yabai/latest.svg?color=green" alt="version"></a>
+    <a href="https://github.com/ctrl0477/yabi/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ctrl0477/yabi.svg?color=green" alt="license"></a>
+    <a href="https://github.com/ctrl0477/yabi/blob/main/doc/yabai.asciidoc"><img src="https://img.shields.io/badge/view-documentation-green.svg" alt="documentation"></a>
+    <a href="https://github.com/ctrl0477/yabi/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/view-changelog-green.svg" alt="changelog"></a>
+    <a href="https://github.com/ctrl0477/yabi/releases"><img src="https://img.shields.io/github/commits-since/ctrl0477/yabi/latest.svg?color=green" alt="version"></a>
 </p>
 
 ### What is yabai?
